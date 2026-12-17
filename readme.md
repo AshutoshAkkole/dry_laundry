@@ -1,13 +1,35 @@
-How to use run this project
+# Dry Laundry
 
-install Node in you device if you didn't have it (lastest version while working on this was 20.11.0).
-go to the root path of this project from cmd or any other terminal.
+A marketing website for a friend's dry-cleaning and laundry business: services, pricing highlights, customer reviews, cleaning tips and contact details. Built with plain JavaScript components, no framework.
 
-#enter these commands
+## Sections
 
-command 1: npm install
-command 2: npm run build
+Header · Home · Services · About us · Tips · Media · Customer reviews (with pagination) · Footer
 
-now go to dist folder it will be created after entering these commands in the root Folder of project itself.
-In the dist folder open index.html. Don't touch rest.
+## Stack
 
+HTML · CSS · JavaScript (ES modules) · Webpack
+
+## Run it
+
+Needs Node 20 or newer.
+
+```bash
+npm install
+npm run dev      # dev server, opens in the browser
+npm run build    # production build into dist/
+```
+
+After a build, open `dist/index.html`.
+
+## Layout
+
+```
+src/
+├── components/   # header, home, services, aboutUs, reviewCard, footer, ...
+├── constants.js  # page content
+└── index.js
+assets/           # images and icons
+fonts/
+mocks/            # HTML mockups
+```
